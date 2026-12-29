@@ -23,4 +23,4 @@ This map is an independent guide built from certifiers' public listings. It may 
 
 Street map tiles come from CARTO or OpenFreeMap, and address search from OpenStreetMap Nominatim. Map data © OpenStreetMap contributors and GeoNames. The map runs on MapLibre GL JS (BSD licence).
 
-A TweniiTalks project.
+A Twenii / @21stApolloSA project.
